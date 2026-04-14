@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+airflow_env/
+venv/
+env/
+.venv/
+
+# Local Data / DB
+data/
+*.csv
+*.json
+*.sqlite
+*.db
+
+# Temporary / Scratch Files
+scratch/
+scratch_*.py
+test_*.py
+
+# Cloned External Repositories
+vrs_model_repo/
